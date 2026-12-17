@@ -19,8 +19,6 @@ A Computer Science undergraduate passionate about **Cybersecurity**, **Network I
 * Managing web servers, configuring CDNs, and optimizing network routing.
 * Improving my English skills for studying abroad.
 
-### 📫 How to reach me
-* **Email:** [iamnimakeshmiri@gmail.com]
 
 <br>
 
